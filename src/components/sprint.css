@@ -3,46 +3,81 @@
   justify-content: space-between;
   align-items: flex-start;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
+  margin-bottom: 16px;
 }
 
-.sprint-head h3 {
+.sprint-name {
   margin: 0;
+  font-size: 22px;
+  overflow-wrap: anywhere;
 }
 
 .sprint-dates {
-  color: #666666;
+  color: var(--muted);
   font-size: 14px;
-  margin: 4px 0 0 0;
+  margin: 6px 0 0 0;
+}
+
+.progress-block {
+  margin-top: 6px;
+}
+
+.progress-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--muted);
+  font-family: var(--mono);
 }
 
 .sprint-lists {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 18px;
+  gap: 20px;
 }
 
 .task-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 10px;
-  padding: 8px 0;
-  border-bottom: 1px solid #eeeeee;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
   font-size: 14px;
 }
 
-.sprint-table {
+.task-row:last-child {
+  border-bottom: none;
+}
+
+.task-row-text {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.sprint-table,
+.rule-table {
   width: 100%;
   border-collapse: collapse;
 }
 
 .sprint-table th,
-.sprint-table td {
+.sprint-table td,
+.rule-table th,
+.rule-table td {
   text-align: left;
-  padding: 8px;
-  border-bottom: 1px solid #eeeeee;
+  padding: 11px 10px;
+  border-bottom: 1px solid var(--border);
   font-size: 14px;
+}
+
+.sprint-table th,
+.rule-table th {
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
 }
 
 @media (max-width: 800px) {
