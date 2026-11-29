@@ -1,17 +1,52 @@
+.summary-layout {
+  display: grid;
+  grid-template-columns: 1fr 230px;
+  gap: 20px;
+  align-items: stretch;
+  margin-bottom: 20px;
+}
+
+.summary-layout .metric-grid {
+  margin-bottom: 0;
+}
+
+.ring-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0;
+}
+
 .chart-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 18px;
+  gap: 20px;
 }
 
 .velocity-text {
   margin: 0 0 6px 0;
   font-size: 14px;
-  color: #444444;
+  color: var(--muted);
 }
 
-@media (max-width: 900px) {
+.velocity-text strong {
+  color: var(--cyan);
+}
+
+@media (max-width: 1000px) {
+  .summary-layout,
   .chart-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+.summary-layout .metric-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 600px) {
+  .summary-layout .metric-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }

@@ -40,7 +40,9 @@ function Analytics({ tasks, sprints }) {
     return (
       <div>
         <h2>Sprint Analytics</h2>
-        <p className="empty-text">No active sprint. Create a sprint to see analytics.</p>
+        <div className="card empty-card">
+          <p>No active sprint. Create a sprint to see analytics.</p>
+        </div>
       </div>
     );
   }
@@ -50,7 +52,12 @@ function Analytics({ tasks, sprints }) {
 
   return (
     <div>
-      <h2>Sprint Analytics - {activeSprint.name}</h2>
+      <div className="page-top">
+        <div>
+          <h2>Sprint Analytics</h2>
+          <p className="page-sub">{activeSprint.name} | {activeSprint.startDate} to {activeSprint.endDate}</p>
+        </div>
+      </div>
       <SummaryCards stats={stats} />
       <div className="chart-grid">
         <BurndownChart sprint={activeSprint} sprintTasks={sprintTasks} />

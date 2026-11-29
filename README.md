@@ -6,14 +6,19 @@ A frontend-only Agile/Scrum web application built with React. It has a drag-and-
 
 ## Features
 
-- Scrum board with Backlog, To Do, In Progress, Review and Done columns
-- Add, edit and delete tasks (title, description, priority, assignee, story points, due date)
-- Drag and drop tasks between columns
-- Sprint management with start and end dates, add or remove tasks from a sprint
-- Summary cards, burndown chart and velocity chart
+- Login and register page (demo login, accounts are stored only in the browser)
+- Dashboard with animated metric cards, completion ring, status and priority bars and risk summary
+- Scrum board with colour coded columns that grow and brighten on hover
+- Add, edit and delete tasks with validation (title and assignee up to 20 words, story points 0 to 100)
+- Search and priority filter on the board
+- Drag and drop tasks between columns, or use the Move menu on a card (works on phones too)
+- Overdue and due-soon badges on tasks
+- Sprint management with start and end dates, progress bars, add or remove tasks from a sprint
+- Burndown chart, velocity chart and completion ring
 - Risk score (0 to 100) with risk level and reasons
+- Toast messages and confirm popups
+- Footer, dark tech theme, responsive layout
 - Data stays after page refresh (Local Storage)
-- Works on desktop and mobile
 
 ## Technologies
 
@@ -38,7 +43,7 @@ npm install
 npm run dev
 ```
 
-Open the link shown in the terminal. Use the "Load Sample Data" button to see the app with demo data.
+Open the link shown in the terminal. Click "Continue with Demo Account" on the login page, then "Load Sample Data" to see the app with demo data.
 
 ## Build
 
